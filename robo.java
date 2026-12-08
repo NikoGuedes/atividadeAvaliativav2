@@ -12,17 +12,16 @@ public abstract class robo {
     private int derrotas;
     private int pontos;
 
-    public robo(int codigo, String nome, int ataque, int defesa) {
-
-        this.codigo = codigo;
-        this.nome = nome;
-        this.ataque = ataque;
-        this.defesa = defesa;
-        this.energiaAtual = 100;
-        this.vitorias = 0;
-        this.derrotas = 0;
-        this.pontos = 0;
-    }
+    public robo(int codigo, String nome, int ataque, int defesa, int energia, int vitorias, int derrotas, int pontos) {
+    this.codigo = codigo;
+    this.nome = nome;
+    this.ataque = ataque;
+    this.defesa = defesa;
+    this.energiaAtual = energia;
+    this.vitorias = vitorias;
+    this.derrotas = derrotas;
+    this.pontos = pontos;
+}
 
     // consultar os atributos
     public int getCodigo() {

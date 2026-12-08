@@ -2,9 +2,11 @@
 
 public class roboDefensivo extends robo {
 
-    public roboDefensivo(int codigo, String nome, int ataque, int defesa) {
-
-        super(codigo, nome, ataque, defesa); 
+    
+    public roboDefensivo(int codigo, String nome, int ataque, int defesa, int energia, int vitorias, int derrotas, int pontos) {
+        
+        super(codigo, nome, ataque, defesa, energia, vitorias, derrotas, pontos);
+        
     }
 
     @Override
